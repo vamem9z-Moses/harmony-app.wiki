@@ -93,4 +93,7 @@ Current environment - Harmony has very manual process for populating shift sched
 ## General requirements
 
 1. Confirmed shifts will be published on Homebase - TBD - The Homebase API is fairly.
+1. Desktop and Mobile application for Providers and Customers / Accounts. 
+1. Mobile application must be available in the iOS and Android app stores.
+1. Desktop (web application) for Harmony users.
 
